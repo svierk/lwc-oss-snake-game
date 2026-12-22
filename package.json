@@ -64,14 +64,5 @@
   "volta": {
     "node": "26.x.x"
   },
-  "lint-staged": {
-    "**/*.{cls,cmp,component,css,html,js,json,md,page,trigger,xml,yaml,yml}": [
-      "prettier --write --check"
-    ],
-    "**/*.{css,html,js}": [
-      "eslint",
-      "jest --passWithNoTests"
-    ]
-  },
   "packageManager": "yarn@4.18.1"
 }
