@@ -13,7 +13,7 @@ Play it live: https://lwc-oss-snake-game.vercel.app/
 
 ## Preview
 
-<img src="./preview.png" alt="preview" width="400">
+<img src="./preview.webp" alt="preview" width="400">
 
 The retro phone is built entirely with HTML and CSS - no images. It scales with the viewport and switches to a
 landscape layout (screen left, keys right) when a phone is held sideways.
